@@ -1,0 +1,31 @@
+# Telegram Bot配置
+# 从 @BotFather 获取的Bot Token
+TELEGRAM_BOT_TOKEN=your_bot_token_here
+
+# utrack API配置
+UTRACK_API_KEY=78tCbNuZmZ2Rxi5C2xcUN8MQYqsihSBf
+
+# Redis配置
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_DB=0
+REDIS_PASSWORD=your_redis_password_here
+
+# 管理员配置（用逗号分隔多个用户ID）
+ADMIN_IDS=7033600780,8126651173
+
+# 默认管理员用户名（用逗号分隔，可选）
+ADMIN_USERNAMES=admin1,admin2
+
+# 日志配置
+LOG_LEVEL=INFO
+LOG_FILE=utrack_monitor_bot.log
+
+# 功能限制配置
+MAX_TWITTER_USERS_PER_USER=50
+MAX_TELEGRAM_USERS_PER_TWITTER=1000
+
+# 机器人运行配置
+BOT_TIMEOUT=30
+BOT_LONG_POLLING_TIMEOUT=5
+BOT_INTERVAL=2 

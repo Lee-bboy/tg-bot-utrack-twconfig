@@ -1,0 +1,22 @@
+# Telegram Bot配置
+# 从 @BotFather 获取的Bot Token
+TELEGRAM_BOT_TOKEN=your_bot_token_here
+
+# Redis配置
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_DB=0
+REDIS_PASSWORD=your_redis_password_here
+
+# 日志配置
+LOG_LEVEL=INFO
+LOG_FILE=twitter_monitor_bot.log
+
+# 功能限制配置
+MAX_TWITTER_USERS_PER_USER=100
+MAX_TELEGRAM_USERS_PER_TWITTER=1000
+
+# 机器人运行配置
+BOT_TIMEOUT=30
+BOT_LONG_POLLING_TIMEOUT=5
+BOT_INTERVAL=2 
